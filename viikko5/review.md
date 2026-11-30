@@ -1,0 +1,1 @@
+Katselmoinnin käyttö helppoa, tällä kertaa ei tullut AI:n pyynnöstä mitään korjausehdotuksia. Käytetty katselmointityökalua miniprojektissa.
