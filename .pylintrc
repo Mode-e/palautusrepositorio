@@ -1,5 +1,5 @@
 [MAIN]
-init-hook='import sys; sys.path.extend(["src", "viikko3/login/src", "viikko4/verkkokauppa/src", "viikko4/maksukortti-mock/src"])'
+init-hook='import sys; sys.path.extend(["src", "viikko3/login/src", "viikko4/verkkokauppa/src", "viikko4/maksukortti-mock/src", "viikko5/int_joukko/src", viikko5/tennis/src])'
 
 [MESSAGES CONTROL]
 disable=too-many-function-args,W0611,W0622,C0114,C0116,C0301
